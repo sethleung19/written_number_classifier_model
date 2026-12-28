@@ -17,7 +17,10 @@ Description: This is a small neural network that is trained to recognize handwri
 - OpenCV
 - Matplotlib
 
-To install: pip install tensorflow numpy opencv-python matplotlib
+To install: 
+```bash
+pip install tensorflow numpy opencv-python matplotlib
+```
 
 
 **How To Use**
