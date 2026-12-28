@@ -45,7 +45,13 @@ pip install tensorflow numpy opencv-python matplotlib
 
 **Current Status and Issues**
 
-The model is stil in its basic starting state. The main problem is that the accuracy on messier drawn digits is pretty low.
+The model is stil in its basic starting state. The main problem is that the accuracy on messier drawn digits is pretty low. The overall model has a 97% accuracy, however the most recent test run only had a success of 6/12 on the custom drawn digits.
+
+**What I Learned**
+
+- Improved my knowledge of TensorFlow and OpenCV
+- Learned how to open images with cv2 so they are instantly processed as a NumPy array
+- Learned about the softmax activation function
 
 **License**
 
