@@ -10,9 +10,9 @@ mnist = tf.keras.datasets.mnist
 
 (x_train,y_train), (x_test, y_test) = mnist.load_data()
 
-# #normaliziation
-x_train = tf.keras.utils.normalize(x_train, axis=1)
-x_test = tf.keras.utils.normalize(x_test, axis=1)
+# #normalization: scale pixel values from 0-255 down to 0-1
+x_train = x_train / 255.0
+x_test = x_test / 255.0
 
 #create the model - sequential is the basic model
 model = tf.keras.models.Sequential()
@@ -46,7 +46,7 @@ image_number = 1
 while os.path.isfile(f"digits/num{image_number}.png"):
     try:
         img = cv2.imread(f"digits/num{image_number}.png")[:,:,0]
-        img = np.invert(np.array([img]))
+        img = np.invert(np.array([img])) / 255.0
         prediction = model.predict(img)
         print(f"I am predicting that this is a {np.argmax(prediction)}")
         plot.imshow(img[0], cmap=plot.cm.binary)
